@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>24th KIAS–APCTP Winter School on Statistical Physics · 2027</title>
+<meta name="description" content="The 24th KIAS–APCTP Winter School on Statistical Physics, 11–15 January 2027. Topic: Stochasticity & Irreversibility.">
+<meta property="og:title" content="24th KIAS–APCTP Winter School on Statistical Physics">
+<meta property="og:description" content="11–15 January 2027 · Stochasticity & Irreversibility">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1b2d;
+    --ink-soft:#44526a;
+    --paper:#f7f5f0;
+    --card:#ffffff;
+    --line:#e2ddd2;
+    --accent:#c2410c;      /* warm: the arrow of time */
+    --accent-2:#1d4e89;    /* cool: equilibrium */
+    --radius:14px;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.65 Inter,"Noto Sans KR",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent-2)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:20;
+    background:rgba(247,245,240,.86);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{font-weight:600;letter-spacing:.01em;text-decoration:none;color:var(--ink);white-space:nowrap}
+  .brand span{color:var(--accent)}
+  nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;overflow-x:auto}
+  nav ul a{color:var(--ink-soft);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+  nav ul a:hover{color:var(--ink)}
+
+  /* ---------- hero ---------- */
+  header.hero{position:relative;overflow:hidden;background:var(--ink);color:#f4f1ea}
+  #walks{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+  .hero .wrap{position:relative;padding:110px 24px 96px}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f0b48f;font-weight:600}
+  .hero h1{
+    font-family:Fraunces,Georgia,serif;font-weight:600;
+    font-size:clamp(34px,5.6vw,64px);line-height:1.06;margin:14px 0 10px;max-width:860px;
+  }
+  .hero .ko{font-family:"Noto Sans KR",sans-serif;font-size:18px;color:#c9cfdb;margin:0 0 32px}
+  .facts{display:flex;flex-wrap:wrap;gap:12px}
+  .fact{
+    border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:9px 18px;
+    font-size:15px;background:rgba(255,255,255,.05)
+  }
+  .fact b{color:#fff;font-weight:600}
+  .topic-line{
+    margin-top:44px;font-family:Fraunces,Georgia,serif;font-size:clamp(22px,3vw,32px);
+    color:#fff
+  }
+  .topic-line em{font-style:normal;color:#f0b48f}
+
+  /* ---------- sections ---------- */
+  section{padding:84px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:none}
+  h2{
+    font-family:Fraunces,Georgia,serif;font-weight:600;font-size:34px;line-height:1.15;margin:0 0 8px
+  }
+  .kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:6px}
+  .lead{font-size:18px;color:var(--ink-soft);max-width:760px;margin:0 0 36px}
+  .grid{display:grid;gap:20px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  }
+  .lec-no{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  .lec-title{font-family:Fraunces,Georgia,serif;font-size:23px;line-height:1.2;margin:8px 0 14px}
+  .lec-who{font-weight:600}
+  .lec-aff{color:var(--ink-soft);font-size:14px}
+  .bar{height:4px;border-radius:4px;margin-bottom:18px;background:linear-gradient(90deg,var(--accent-2),var(--accent))}
+
+  .tba{
+    display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;
+    color:var(--accent);background:#fbeadf;border-radius:6px;padding:2px 8px;vertical-align:middle
+  }
+
+  /* schedule */
+  .sched{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:15px}
+  .sched th,.sched td{padding:14px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .sched tr:last-child td{border-bottom:none}
+  .sched th{background:#efebe2;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+  .sched td:first-child{white-space:nowrap;font-weight:600;width:150px}
+  .note{font-size:14px;color:var(--ink-soft);margin-top:14px}
+
+  dl.kv{margin:0;display:grid;grid-template-columns:150px 1fr;gap:12px 20px}
+  dl.kv dt{color:var(--ink-soft);font-weight:500}
+  dl.kv dd{margin:0}
+
+  .people{list-style:none;padding:0;margin:0}
+  .people li{padding:10px 0;border-bottom:1px dashed var(--line)}
+  .people li:last-child{border-bottom:none}
+
+  .btn{
+    display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;
+    background:var(--ink);color:#fff;margin-top:8px
+  }
+  .btn[aria-disabled="true"]{background:#c9c3b6;pointer-events:none}
+
+  .past{columns:2 260px;padding-left:18px;margin:0}
+  .past li{margin:4px 0;break-inside:avoid}
+
+  footer{background:var(--ink);color:#aeb6c6;font-size:14px;padding:40px 0}
+  footer a{color:#f0b48f}
+
+  @media (max-width:640px){
+    nav ul{display:none}
+    dl.kv{grid-template-columns:1fr}
+    dl.kv dt{margin-top:8px}
+    .sched td:first-child{width:auto}
+  }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Winter School <span>2027</span></a>
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#lectures">Lectures</a></li>
+      <li><a href="#program">Program</a></li>
+      <li><a href="#registration">Registration</a></li>
+      <li><a href="#venue">Venue</a></li>
+      <li><a href="#organizers">Organizers</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="walks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="eyebrow">The 24th KIAS–APCTP</div>
+    <h1>Winter School on Statistical Physics</h1>
+    <p class="ko">제24회 통계물리 겨울학교</p>
+    <div class="facts">
+      <div class="fact"><b>11 – 15 January 2027</b></div>
+      <div class="fact">Venue: <b>The Shilla Seoul</b></div>
+      <div class="fact">🎤 Special stage: <b>ILLIT</b></div>
+      <div class="fact">Lectures in Korean</div>
+    </div>
+    <div class="topic-line">Topic: <em>Stochasticity</em> &amp; <em>Irreversibility</em></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= OVERVIEW ================= -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="kicker">Overview</div>
+      <h2>About the school</h2>
+      <p class="lead">
+        Held every January since 2003, the KIAS–APCTP Winter School is the annual school of the
+        Korean statistical physics community. It gives graduate students and early-career researchers
+        a week of intensive lectures, together with team projects that put the material into practice.
+      </p>
+      <div class="grid g2">
+        <div class="card">
+          <h3 style="margin-top:0">This year's theme</h3>
+          <p style="margin-bottom:0">
+            Fluctuations are everywhere in small and driven systems, and the arrow of time emerges only
+            once we look at them statistically. The 24th school is built around
+            <b>Stochasticity &amp; Irreversibility</b>: how to describe noisy, out-of-equilibrium
+            dynamics, how macroscopic transport and hydrodynamics arise from them, and what
+            thermodynamics has to say about the cost of being away from equilibrium.
+          </p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Format</h3>
+          <ul style="margin:0;padding-left:20px">
+            <li>Three lecture series by invited lecturers (about 15 hours in total)</li>
+            <li>Team projects on problems set by the lecturers, presented on the last day</li>
+            <li>Awards for the best team presentations — Porsche 911 Carrera 4S, Rolex Daytona and a Maldives trip for the top three 🏎️</li>
+            <li>All lectures are given in Korean</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LECTURES ================= -->
+  <section id="lectures">
+    <div class="wrap">
+      <div class="kicker">Lectures</div>
+      <h2>Lecture series</h2>
+      <p class="lead">Three lecture series, each building toward a different face of nonequilibrium physics.</p>
+      <div class="grid g3">
+        <article class="card">
+          <div class="bar"></div>
+          <div class="lec-no">Lecture 1</div>
+          <div class="lec-title">Nonequilibrium &amp; Stochastic Dynamics</div>
+        </article>
+        <article class="card">
+          <div class="bar"></div>
+          <div class="lec-no">Lecture 2</div>
+          <div class="lec-title">Kinetic Theory &amp; Hydrodynamics</div>
+        </article>
+        <article class="card">
+          <div class="bar"></div>
+          <div class="lec-no">Lecture 3</div>
+          <div class="lec-title">Thermodynamics</div>
+        </article>
+      </div>
+      <p class="note">Lecture notes will be posted here during the school. <span class="tba">TBA</span></p>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAM ================= -->
+  <section id="program">
+    <div class="wrap">
+      <div class="kicker">Program</div>
+      <h2>Week at a glance</h2>
+      <p class="lead">The detailed timetable will be announced. The outline below shows the usual shape of the week.</p>
+      <table class="sched">
+        <thead><tr><th>Day</th><th>Plan <span class="tba">Tentative</span></th></tr></thead>
+        <tbody>
+          <tr><td>Mon, Jan 11</td><td>Arrival &amp; check-in · Opening and team assignment (evening)</td></tr>
+          <tr><td>Tue, Jan 12</td><td>Lectures 1–3 · Team project work</td></tr>
+          <tr><td>Wed, Jan 13</td><td>Lectures 1–3 · Team project work · Banquet with a <b>celebration performance by ILLIT</b> 🎤</td></tr>
+          <tr><td>Thu, Jan 14</td><td>Lectures 1–3 · Team project work</td></tr>
+          <tr><td>Fri, Jan 15</td><td>Team project presentations · Awards &amp; closing</td></tr>
+        </tbody>
+      </table>
+      <p class="note">
+        Team presentations: 12 min talk + 3 min Q&amp;A per team, judged by the lecturers and the
+        school chair on validity, clarity and creativity.
+      </p>
+      <div class="grid g3" style="margin-top:20px">
+        <div class="card">
+          <div style="font-size:36px;line-height:1">🥇</div>
+          <div class="lec-no" style="margin-top:12px">Team project · 1st prize</div>
+          <div class="lec-title" style="margin:4px 0 6px">Porsche 911 Carrera 4S</div>
+          <div class="lec-aff">All-wheel drive, so it never slips out of the stationary state. Keys handed over at the closing ceremony.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:36px;line-height:1">🥈</div>
+          <div class="lec-no" style="margin-top:12px">Team project · 2nd prize</div>
+          <div class="lec-title" style="margin:4px 0 6px">Rolex Cosmograph Daytona</div>
+          <div class="lec-aff">A self-winding clock: the only machine at the school that runs on fluctuations alone.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:36px;line-height:1">🥉</div>
+          <div class="lec-no" style="margin-top:12px">Team project · 3rd prize</div>
+          <div class="lec-title" style="margin:4px 0 6px">7 nights in the Maldives</div>
+          <div class="lec-aff">Overwater villa for two. Plenty of time to relax toward equilibrium.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REGISTRATION ================= -->
+  <section id="registration">
+    <div class="wrap">
+      <div class="kicker">Registration</div>
+      <h2>How to join</h2>
+      <p class="lead">
+        The school is open to graduate students, postdocs and researchers in statistical physics and
+        related fields. Registration details will be announced on this page and through the
+        KPS Statistical Physics Division mailing list.
+      </p>
+      <div class="card">
+        <dl class="kv">
+          <dt>Registration</dt><dd><span class="tba">TBA</span></dd>
+          <dt>Deadline</dt><dd><span class="tba">TBA</span></dd>
+          <dt>Fee</dt><dd><span class="tba">TBA</span></dd>
+          <dt>Accommodation</dt><dd><span class="tba">TBA</span></dd>
+        </dl>
+        <!-- TODO: put the official registration link in href and remove aria-disabled -->
+        <a class="btn" href="#" aria-disabled="true">Registration opens soon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VENUE ================= -->
+  <section id="venue">
+    <div class="wrap">
+      <div class="kicker">Venue</div>
+      <h2>Venue &amp; travel</h2>
+      <div class="grid g2">
+        <div class="card">
+          <dl class="kv">
+            <dt>Venue</dt><dd>The Shilla Seoul (서울신라호텔)<br><span style="color:var(--ink-soft);font-size:14px">249 Dongho-ro, Jung-gu, Seoul</span></dd>
+            <dt>Dates</dt><dd>11 (Mon) – 15 (Fri) January 2027</dd>
+            <dt>Check-in</dt><dd><span class="tba">TBA</span></dd>
+          </dl>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">🎤 Special performance</h3>
+          <p style="margin:0">
+            The Wednesday banquet will close with a celebration performance by <b>ILLIT</b>.
+            Light sticks are welcome; partition functions are optional.
+          </p>
+          <p style="margin:12px 0 0;color:var(--ink-soft);font-size:14px">
+            Nearest subway: Dongguk Univ. Station (Line 3), Exit 5.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ORGANIZERS ================= -->
+  <section id="organizers">
+    <div class="wrap">
+      <div class="kicker">People</div>
+      <h2>Organizers &amp; sponsors</h2>
+      <div class="grid g2">
+        <div class="card">
+          <h3 style="margin-top:0">Organizing committee</h3>
+          <!-- TODO: fill in the 2027 committee -->
+          <ul class="people">
+            <li><span class="tba">TBA</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Sponsors</h3>
+          <ul class="people">
+            <li><b>Maxwell's Demon Security Co.</b><br><span style="color:var(--ink-soft);font-size:14px">"We keep entropy out at the door."</span></li>
+            <li><b>Boltzmann Brain Cafeteria</b><br><span style="color:var(--ink-soft);font-size:14px">"Menus that fluctuated into existence — and still taste good."</span></li>
+            <li><b>Jarzynski Equality Bank</b><br><span style="color:var(--ink-soft);font-size:14px">"On average, you never lose."</span></li>
+            <li><b>Langevin Noise-Cancelling Headphones</b><br><span style="color:var(--ink-soft);font-size:14px">"White noise, now in colour."</span></li>
+          </ul>
+          <h3>Contact</h3>
+          <!-- TODO: contact e-mail -->
+          <p style="margin:0"><span class="tba">TBA</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PAST SCHOOLS ================= -->
+  <section id="past">
+    <div class="wrap">
+      <div class="kicker">Archive</div>
+      <h2>Past schools</h2>
+      <p class="lead">Full list on the <a href="https://sites.google.com/site/statphysmeeting/winterschool">KPS Statistical Physics Division</a> site.</p>
+      <ul class="past">
+        <li><a href="https://events.kias.re.kr/h/winter2026/">23rd · 2026</a> — Phase Transitions and Scaling</li>
+        <li><a href="https://events.kias.re.kr/h/winter2025/">22nd · 2025</a></li>
+        <li><a href="https://events.kias.re.kr/h/winter2024/?pageNo=5324">21st · 2024</a></li>
+        <li><a href="https://events.kias.re.kr/h/statisticalphysics2023/">20th · 2023</a> — Statistical Physics of Quantum Systems</li>
+        <li><a href="https://events.kias.re.kr/h/statphys.winterschool/?pageNo=4527">19th · 2022</a></li>
+        <li><a href="https://old.apctp.org/plan.php/statws2021">18th · 2021</a></li>
+        <li><a href="https://old.apctp.org/plan.php/statws2020">17th · 2020</a></li>
+        <li><a href="https://old.apctp.org/plan.php/statws2019">16th · 2019</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    24th KIAS–APCTP Winter School on Statistical Physics · 11–15 January 2027<br>
+    Just-for-fun fan page. Venue, performance and prizes are jokes; not affiliated with KIAS, APCTP or ILLIT.
+  </div>
+</footer>
+
+<script>
+/* Hero background: a few random walkers leaving fading trails —
+   stochastic paths that never retrace themselves. */
+(function(){
+  const c = document.getElementById('walks');
+  if(!c) return;
+  const ctx = c.getContext('2d');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, dpr, walkers;
+
+  function resize(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = c.clientWidth; H = c.clientHeight;
+    c.width = W*dpr; c.height = H*dpr;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.fillStyle = '#0f1b2d'; ctx.fillRect(0,0,W,H);
+    const n = Math.max(6, Math.round(W/120));
+    walkers = Array.from({length:n}, (_,i) => ({
+      x: Math.random()*W, y: Math.random()*H,
+      hue: i % 2 ? '240,180,143' : '140,170,215',
+      drift: (Math.random()-.5)*0.25
+    }));
+  }
+
+  function gauss(){ // Box–Muller
+    let u=0,v=0; while(!u) u=Math.random(); while(!v) v=Math.random();
+    return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);
+  }
+
+  function step(){
+    ctx.fillStyle = 'rgba(15,27,45,0.035)'; // slow fade = memory of the past
+    ctx.fillRect(0,0,W,H);
+    ctx.lineWidth = 1.2;
+    for(const w of walkers){
+      const nx = w.x + 0.6 + w.drift + gauss()*2.2;   // small rightward bias: the arrow of time
+      const ny = w.y + gauss()*2.2;
+      ctx.strokeStyle = `rgba(${w.hue},0.75)`;
+      ctx.beginPath(); ctx.moveTo(w.x,w.y); ctx.lineTo(nx,ny); ctx.stroke();
+      w.x = nx; w.y = ny;
+      if(w.x > W+10){ w.x = -10; w.y = Math.random()*H; }
+      if(w.y < -10) w.y = H+10; else if(w.y > H+10) w.y = -10;
+    }
+  }
+
+  resize();
+  window.addEventListener('resize', resize);
+  if(reduce){ for(let i=0;i<900;i++) step(); return; }
+  (function loop(){ step(); requestAnimationFrame(loop); })();
+})();
+</script>
+</body>
+</html>
